@@ -1,0 +1,41 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Crime
+
+NOTE: Processing inline DATALINES (50 lines)
+
+NOTE: Read 50 rows from DATALINES.
+NOTE: Wrote Crime (50 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINCOMP data=Crime
+
+NOTE: Using Python sklearn version 1.9.0
+NOTE: Wrote Components_CORR (50 rows, 15 columns).
+NOTE: PROC PRINCOMP completed.
+NOTE: PROC IML 
+
+
+NOTE: PROC IML elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA all
+
+NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).
+
+NOTE: Read 50 rows from Components_CORR.
+NOTE: Read 50 rows from scoreRCorr.
+NOTE: Wrote all (50 rows, 23 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: Option TITLE changed to Classical Scores.
+NOTE: PROC SGPLOT data=all
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+NOTE: Option TITLE changed to Robust Scores.
+NOTE: PROC SGPLOT data=all
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg

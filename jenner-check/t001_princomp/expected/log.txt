@@ -1,0 +1,39 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Crime
+
+NOTE: Processing inline DATALINES (50 lines)
+
+NOTE: Read 50 rows from DATALINES.
+NOTE: Wrote Crime (50 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINCOMP data=Crime
+
+NOTE: Using Python sklearn version 1.9.0
+NOTE: Eigenvalues of the Correlation Matrix:
+NOTE:   Prin1: Eigenvalue=4.114960  Proportion=0.5879  Cumulative=0.5879
+NOTE:   Prin2: Eigenvalue=1.238722  Proportion=0.1770  Cumulative=0.7648
+NOTE:   Prin3: Eigenvalue=0.725817  Proportion=0.1037  Cumulative=0.8685
+NOTE:   Prin4: Eigenvalue=0.316432  Proportion=0.0452  Cumulative=0.9137
+NOTE:   Prin5: Eigenvalue=0.257974  Proportion=0.0369  Cumulative=0.9506
+NOTE:   Prin6: Eigenvalue=0.222039  Proportion=0.0317  Cumulative=0.9823
+NOTE:   Prin7: Eigenvalue=0.124056  Proportion=0.0177  Cumulative=1.0000
+NOTE: Eigenvectors:
+NOTE:   Variable          Prin1      Prin2      Prin3      Prin4      Prin5      Prin6      Prin7
+NOTE:   Murder          0.300279   -0.629174    0.178245   -0.232114    0.538123   -0.259117   -0.267593
+NOTE:   Rape            0.431759   -0.169435   -0.244198    0.062216    0.188471    0.773271    0.296485
+NOTE:   Robbery         0.396875    0.042247    0.495861   -0.557989   -0.519977    0.114385    0.003903
+NOTE:   Assault         0.396652   -0.343528   -0.069510    0.629804   -0.506651   -0.172363   -0.191745
+NOTE:   Burglary        0.440157    0.203341   -0.209895   -0.057555    0.101033   -0.535987    0.648117
+NOTE:   Larceny         0.357360    0.402319   -0.539231   -0.234890    0.030099   -0.039406   -0.601690
+NOTE:   Auto_Theft      0.295177    0.502421    0.568384    0.419238    0.369753    0.057298   -0.147046
+NOTE: Number of Observations: 50
+NOTE: Analysis based on Correlation Matrix
+NOTE: Wrote Components_CORR (50 rows, 15 columns).
+NOTE: ODS plot written: princomp_scores.spec.json
+NOTE: PROC PRINCOMP ODS Graphics generated.
+NOTE: PROC PRINCOMP completed.
+NOTE: PROC PRINT data=Components_CORR
+
+NOTE: PROC PRINT completed: 5 observations printed, 7 variables

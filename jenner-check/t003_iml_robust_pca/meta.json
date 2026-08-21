@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_iml_robust_pca",
+  "source_file": "PCA Data science.sas",
+  "source_blob_sha": "87cc2ed527ae89f8a591d0f073b0452944bf6622",
+  "source_commit": "582ea76400690d94487530f0e7711b3b9b886454",
+  "notes": "Robust PCA via PROC IML's MCD (Minimum Covariance Determinant) subroutine on the same crime dataset -- same 75%-subset robust covariance/correlation/eigen logic as the source. Three edits for Jenner compatibility (all filed as regression tests): 'read all var varNames into X;' inlined to a literal var list; 'RobCorr = cov2corr(RobCov);' replaced with an equivalent manual cov-to-corr scaling (RobCov / (std * std'), the standard formula); and 'est[3:2+p,]' changed to 'est[2:1+p,]' because Jenner's CALL MCD returns an (p+1)xp est matrix rather than the documented (2+p)xp shape (it omits the row-2 eigenvalues of the scatter matrix)."
+}

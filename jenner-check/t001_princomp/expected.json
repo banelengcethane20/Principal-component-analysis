@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-21T06:50:00Z",
+  "_captured_run_id": "r_8556a442e6b44c69b3a56c5916522d8c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC PRINCOMP data=Crime",
+    "NOTE: Wrote Components_CORR (50 rows, 15 columns).",
+    "NOTE: PROC PRINCOMP completed.",
+    "NOTE: PROC PRINT completed: 5 observations printed, 7 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_means_sgplot",
+  "source_file": "PCA Data science.sas",
+  "source_blob_sha": "87cc2ed527ae89f8a591d0f073b0452944bf6622",
+  "source_commit": "582ea76400690d94487530f0e7711b3b9b886454",
+  "notes": "Merges classical PROC PRINCOMP scores with the robust MCD-based PCA scores and runs PROC MEANS + two PROC SGPLOT scatter plots (Prin1/Prin2 and RobPC1/RobPC2), exactly as the source's closing section does. Four edits for Jenner compatibility (all filed as regression tests): same var-list, cov2corr, and MCD-shape edits as t002/t003; plus 'create scoreRCorr from scores[c=(\"RobPC1\":\"RobPC7\")];' rewritten to pre-compute the name vector and use the full 'colname=' keyword (Jenner drops both the 'c=' abbreviation and inline colon-range operands); and 'format State $7.;' inside PROC SGPLOT changed to 'format State $char7.;' (Jenner's SGPLOT FORMAT statement rejects the bare $w. shorthand, which is documented as identical to $CHARw.)."
+}
