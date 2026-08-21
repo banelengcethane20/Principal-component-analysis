@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_princomp",
+  "source_file": "PCA Data science.sas",
+  "source_blob_sha": "87cc2ed527ae89f8a591d0f073b0452944bf6622",
+  "source_commit": "582ea76400690d94487530f0e7711b3b9b886454",
+  "notes": "Classical PCA via PROC PRINCOMP on the 50-state US crime dataset (inline datalines, unmodified from source). Moved the in-step 'ods select Eigenvectors EigenValues ScreePlot ...;' statement to a standalone statement before the PROC step (Jenner's PROC PRINCOMP parser does not yet accept ODS SELECT inside the step; filed as a regression test)."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_iml_classical_pca",
+  "source_file": "PCA Data science.sas",
+  "source_blob_sha": "87cc2ed527ae89f8a591d0f073b0452944bf6622",
+  "source_commit": "582ea76400690d94487530f0e7711b3b9b886454",
+  "notes": "Classical PCA via PROC IML (cov/eigen decomposition) on the same crime dataset, using the same varNames/eigen/scale logic as the source. Two edits for Jenner compatibility (both filed as regression tests): 'read all var varNames into X;' (matrix-variable VAR clause) inlined to a literal var list, and 'R = cov2corr(S);' replaced with the documented-equivalent 'R = corr(X);' (the script's own comment already notes cov2corr(S) = corr(X))."
+}
